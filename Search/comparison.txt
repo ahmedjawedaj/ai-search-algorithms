@@ -1,0 +1,10 @@
+1. Which search algorithm(s) perform better in terms of time efficiency (i.e., runs fastest)?
+Why?
+DFS was fastest (0.0002 s). It explored 140 nodes and reached the goal quickly by going deep on one route, so it did less work overall.
+A* was next (~0.0003–0.0004 s). It explored 240 nodes because the distance estimate guided expansions toward the goal.
+BFS was slowest (~0.0003–0.0004 s). It explored 396 nodes since it expands level by level and touches more states before it reaches the goal.
+
+2. Which search algorithm(s) is better in terms of returning the shortest path? Why?
+A* and BFS both returned the shortest path (39 steps). BFS guarantees the fewest steps on an unweighted grid by exploring in layers.
+A* also finds the shortest path when the straight line estimate does not overestimate.
+DFS gave a longer path (107 steps) because it focuses on depth first, not on shortest distance.
